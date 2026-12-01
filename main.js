@@ -189,6 +189,8 @@
     var after = document.getElementById("process-after");
     ScrollTrigger.create({
       trigger: ".process", start: "top top", end: "bottom bottom",
+      onLeave: function () { if (processWhite) { processWhite = false; onScrollColour(); } },
+      onLeaveBack: function () { if (processWhite) { processWhite = false; onScrollColour(); } },
       onUpdate: function (self) {
         var p = self.progress;
         var ex = Math.max(0, Math.min(1, (p - 0.12) / 0.45));      // expansion phase
