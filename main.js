@@ -64,7 +64,7 @@
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 
     THREADS.forEach(function (th, i) {
-      var local = Math.max(0, Math.min(1, progress * 1.5 - i * 0.07));
+      var local = Math.max(0, Math.min(1, 0.38 + progress * 1.1 - i * 0.07)); // threads already partly woven on first screen, complete as you scroll
       var steps = 140, upto = Math.floor(steps * local);
       if (upto < 2) return;
       ctx.beginPath();
