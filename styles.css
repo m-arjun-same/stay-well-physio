@@ -69,13 +69,15 @@ body.menu-open .menu{visibility:visible;opacity:1}
 /* ---------- 1 · MV ---------- */
 .mv{height:200vh;position:relative;z-index:1}
 .mv__inner{position:sticky;top:0;height:100svh;display:flex;align-items:center;justify-content:center}
+.mv__photo{position:absolute;inset:0;background:url("https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=2000&q=80&auto=format&fit=crop") center/cover no-repeat;opacity:0}
 .mv__symbol{width:clamp(10px,11.4vw,160px);position:absolute;top:40px;left:50%;transform:translateX(-50%);opacity:.95}
+.mv__wordmark{position:absolute;top:24%;left:50%;transform:translateX(-50%);font-family:var(--serif);font-size:clamp(38px,6.4vw,92px);letter-spacing:.04em;color:#fff;white-space:nowrap}
 .mv__contents{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);width:fit-content;max-width:92vw;text-align:center;color:#fff}
-.mv__title{font-size:clamp(10px,3.43vw,48px);font-weight:400;letter-spacing:-.02em;line-height:1.2;margin-bottom:8px}
+.mv__title{font-family:var(--serif);font-size:clamp(10px,3.43vw,48px);font-weight:500;letter-spacing:0;line-height:1.2;margin-bottom:8px}
 .mv__text{font-size:clamp(10px,1vw,14px);letter-spacing:-.03em;line-height:1.7;font-weight:300}
 
 /* ---------- 2 · PHILOSOPHY ---------- */
-.philosophy{position:relative;z-index:1;padding:160px var(--pad) 300px;color:var(--bg)}
+.philosophy{position:relative;z-index:1;padding:160px var(--pad) 300px;color:var(--bg);background:linear-gradient(rgba(38,54,44,.38),rgba(38,54,44,.38)),url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=2000&q=80&auto=format&fit=crop") center/cover no-repeat}
 .philosophy__inner{max-width:1200px;margin-inline:auto}
 .philosophy__contents{margin-left:auto;width:min(560px,100%)}
 .philosophy .sub-title{margin-bottom:40px}
