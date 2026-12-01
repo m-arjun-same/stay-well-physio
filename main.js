@@ -68,7 +68,7 @@
   function drawLines(progress, t) {
     ctx.clearRect(0, 0, W, H);
     var g = ctx.createLinearGradient(0, 0, 0, H);
-    g.addColorStop(0, "#002c1c"); g.addColorStop(0.55, "#003c26"); g.addColorStop(1, "#002c1c");
+    g.addColorStop(0, "#030407"); g.addColorStop(0.55, "#1558C9"); g.addColorStop(1, "#030407");
     ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     THREADS.forEach(function (th, i) {
       var local = Math.max(0, Math.min(1, 0.38 + progress * 1.1 - i * 0.07));
@@ -79,7 +79,7 @@
         var p = threadPoint(th, s / steps, t);
         if (s === 0) ctx.moveTo(p[0], p[1]); else ctx.lineTo(p[0], p[1]);
       }
-      ctx.strokeStyle = "rgba(226,240,228,0.34)"; ctx.lineWidth = 1; ctx.stroke();
+      ctx.strokeStyle = "rgba(212,255,36,0.34)"; ctx.lineWidth = 1; ctx.stroke();
       [0, 0.25, 0.5, 0.75, local].forEach(function (u) {
         if (u > local) return;
         var p = threadPoint(th, u, t);
