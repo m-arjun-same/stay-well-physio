@@ -13,6 +13,17 @@
 </head>
 <body id="top">
 
+
+<!-- Preloader (Fitosauna: percentage counter + bar) -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__centre">
+    <svg class="logo-mark preloader__mark" viewBox="0 0 40 52" fill="none" aria-hidden="true"><path d="M20 50 C20 34 20 18 20 2 M20 34 C12 30 6 22 6 12 M20 26 C28 22 34 14 34 4 M20 42 C13 39 8 33 7 25 M20 42 C27 39 32 33 33 25" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+    <span class="preloader__word">Stay Well</span>
+  </div>
+  <span class="preloader__pct" id="preloader-pct">0%</span>
+  <div class="preloader__track"><div class="preloader__bar" id="preloader-bar"></div></div>
+</div>
+
 <div class="progress" id="progress" aria-hidden="true"></div>
 
 <!-- ================= HEADER (Lifecare: logo, nav, Get Started) ================= -->
@@ -23,19 +34,22 @@
   </a>
   <nav class="header__nav" aria-label="Main">
     <a href="#why">Why Stay Well</a>
+    <a href="#care">Care Areas</a>
     <a href="#services">Services</a>
     <a href="#visit">Your Visit</a>
+    <a href="#questions">Questions</a>
     <a href="#updates">Updates</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="header__actions">
     <a class="header__phone" href="tel:+16478915272">+1 647 891 5272</a>
-    <a class="btn btn--dark magnetic" href="#contact"><span>Get Started</span></a>
+    <a class="btn btn--amber magnetic" href="#contact"><span>Book a Visit</span></a>
     <button class="burger" id="menu-button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>
   <div class="menu" id="menu" aria-hidden="true">
     <nav class="menu__nav" aria-label="Menu">
       <a href="#why">Why Stay Well</a>
+      <a href="#care">Care Areas</a>
       <a href="#services">Services</a>
       <a href="#visit">Your Visit</a>
       <a href="#updates">Updates</a>
@@ -93,6 +107,17 @@
   </div>
 </div>
 
+
+<!-- ================= STATEMENTS (Fitosauna pinned text-block) ================= -->
+<section class="text-blocks" id="text-blocks">
+  <div class="text-block">
+    <img class="text-block__bg" id="tb-bg" src="assets/img-questions.jpg" alt="" loading="lazy">
+    <h2 class="tb-line is-active">Modern life leaves little room for recovery</h2>
+    <h2 class="tb-line">Stay Well is here to make recovery possible</h2>
+    <h2 class="tb-line">Hands-on care to “reset” body, mind, and muscle</h2>
+  </div>
+</section>
+
 <!-- ================= WHY CHOOSE (Lifecare grid) ================= -->
 <section class="section why" id="why">
   <div class="section__head" data-reveal>
@@ -120,6 +145,84 @@
       <h3>Two locations, one team</h3>
       <p>Stay Well grows from Hands On Physiotherapy and Rehab Centre in Markham — serving patients there since 2015.</p>
     </article>
+  </div>
+</section>
+
+
+<!-- ================= CARE AREAS (Fitosauna info blocks, 01/07) ================= -->
+<section class="section info" id="care">
+  <div class="info__outer">
+    <div class="info__left">
+      <div class="info__left-content" data-reveal>
+        <p class="eyebrow">Care areas</p>
+        <h2>Care, area<br>by area</h2>
+        <p>Seven areas of care, one consistent plan — from a first assessment to a return to the activities you love.</p>
+        <p class="info__counter"><span id="info-cur">01</span> / 07</p>
+        <div class="info__controls">
+          <button class="round-btn" id="info-prev" aria-label="Previous care area">←</button>
+          <button class="round-btn" id="info-next" aria-label="Next care area">→</button>
+        </div>
+      </div>
+    </div>
+    <div class="info__right">
+      <div class="info__stage" id="info-stage">
+        <article class="info-card is-active">
+          <figure class="info-card__img"><img src="assets/work-assessment.jpg" alt="Physiotherapist assessing a patient"></figure>
+          <h3>Physiotherapy</h3><p>Assessment-led care for pain, injury and movement — hands-on treatment and guided exercise, one-on-one.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="assets/img-pelvic.jpg" alt="Gentle guided movement" loading="lazy"></figure>
+          <h3>Pelvic Health</h3><p>Private, unhurried care for pelvic health concerns — before and after birth, and at every stage of life.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="assets/work-hands-on.jpg" alt="Hands-on massage treatment" loading="lazy"></figure>
+          <h3>Registered Massage Therapy</h3><p>Treatment-focused massage that supports your physiotherapy plan, in the same clinic, on the same page.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="assets/img-sports.jpg" alt="Strength training for sports rehabilitation" loading="lazy"></figure>
+          <h3>Sports Injury Rehabilitation</h3><p>Structured return-to-sport rehabilitation — strength, control and confidence rebuilt stage by stage.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="assets/work-recovery.jpg" alt="Guided post-surgical rehabilitation exercise" loading="lazy"></figure>
+          <h3>Post-Surgical Rehabilitation</h3><p>Rehabilitation that follows your surgeon's protocol, at your pace, from first steps to full return.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="assets/img-consult.jpg" alt="Clinician consulting a patient" loading="lazy"></figure>
+          <h3>TMJ &amp; Headache Treatment</h3><p>Care for jaw pain and related headaches, assessed together — the jaw, neck and posture as one picture.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="assets/img-core.jpg" alt="Guided core exercise" loading="lazy"></figure>
+          <h3>Chronic Pain Management</h3><p>Patient, paced programs for persistent pain — building capacity gradually, with a plan you can keep.</p>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= HOW WE WORK (Ondo: deep-green band, sticky steps + photos) ================= -->
+<section class="section work" id="work">
+  <div class="work__panel">
+    <div class="work__left">
+      <div class="work__sticky" data-reveal>
+        <p class="eyebrow eyebrow--light">How we work</p>
+        <h2>Three steps,<br>one plan</h2>
+        <p>Every recovery at Stay Well follows the same honest path — understand, treat, rebuild.</p>
+      </div>
+    </div>
+    <div class="work__steps" data-reveal-group>
+      <article class="work-step">
+        <figure class="work-step__img"><img class="parallax-img" src="assets/work-assessment.jpg" alt="Assessment — physiotherapist reviewing scans with a patient" loading="lazy"></figure>
+        <div class="work-step__txt"><span class="work-step__num">01</span><div><h3>Assessment</h3><p>We listen to your history, test how you move, and agree on goals together — before any treatment begins.</p></div></div>
+      </article>
+      <article class="work-step">
+        <figure class="work-step__img"><img class="parallax-img" src="assets/work-hands-on.jpg" alt="Hands-on treatment" loading="lazy"></figure>
+        <div class="work-step__txt"><span class="work-step__num">02</span><div><h3>Hands-on treatment</h3><p>Manual therapy and treatment-focused care, one-on-one in a private room, at an unhurried pace.</p></div></div>
+      </article>
+      <article class="work-step">
+        <figure class="work-step__img"><img class="parallax-img" src="assets/work-recovery.jpg" alt="Guided recovery exercise" loading="lazy"></figure>
+        <div class="work-step__txt"><span class="work-step__num">03</span><div><h3>Guided recovery</h3><p>A home program that fits your day, reviewed and adjusted at every visit as you get stronger.</p></div></div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -187,6 +290,51 @@
         <div class="stat"><span class="stat__num" data-count="2">0</span><span class="stat__label">Clinic locations</span></div>
         <div class="stat"><span class="stat__num" data-count="11">0</span><span class="stat__label">Years of Hands On care</span></div>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= VISIT FILM BLOCK (Fitosauna video block) ================= -->
+<section class="video-block" id="film">
+  <img class="video-block__bg" id="vb-bg" src="assets/work-hands-on.jpg" alt="" loading="lazy">
+  <div class="video-block__left" data-reveal>
+    <h2>Careful therapy, from the first visit</h2>
+    <p>Your first visit is a conversation and an assessment. We listen, test how you move, and agree on goals together — then a treatment takes form.</p>
+  </div>
+  <a class="video-block__play" href="#questions" aria-label="See common questions"><span>▶</span></a>
+  <div class="video-block__right" data-reveal>
+    <p>One-on-one appointments, a home program that fits your day, and follow-up that adjusts as you recover.</p>
+    <a class="btn btn--light magnetic" href="#contact"><span>Book a Consultation</span><span class="btn__arrow">→</span></a>
+  </div>
+</section>
+
+<!-- ================= QUESTIONS (Fitosauna accordion) ================= -->
+<section class="section questions" id="questions">
+  <div class="section__head" data-reveal>
+    <p class="eyebrow">Questions</p>
+    <h2>Built for<br>long-term recovery</h2>
+  </div>
+  <div class="acc" id="acc" data-reveal>
+    <div class="acc__item">
+      <button class="acc__head" aria-expanded="false">How do I book an appointment?<span class="acc__icon">+</span></button>
+      <div class="acc__body"><p>Send the short form on this page or message us on WhatsApp at +1 647 891 5272. We will call you back to find a time and discuss your care — please don't send symptoms or health details by form or message.</p></div>
+    </div>
+    <div class="acc__item">
+      <button class="acc__head" aria-expanded="false">What should I expect at the assessment?<span class="acc__icon">+</span></button>
+      <div class="acc__body"><p>A conversation about your history and goals, followed by movement testing. Together we agree on a plan — what we will treat, how we will progress it, and what you will do at home.</p></div>
+    </div>
+    <div class="acc__item">
+      <button class="acc__head" aria-expanded="false">Is pelvic health care private?<span class="acc__icon">+</span></button>
+      <div class="acc__body"><p>Yes. Pelvic health appointments are one-on-one, in a private room, at an unhurried pace — and always your choice, at every step.</p></div>
+    </div>
+    <div class="acc__item">
+      <button class="acc__head" aria-expanded="false">Where is the clinic?<span class="acc__icon">+</span></button>
+      <div class="acc__body"><p>2866 Shortreed Gardens, Pickering, ON L1X 0R6 — in Seaton, North Pickering. Our sister clinic, Hands On Physiotherapy and Rehab Centre, is in Markham.</p></div>
+    </div>
+    <div class="acc__item">
+      <button class="acc__head" aria-expanded="false">What happens after my first visit?<span class="acc__icon">+</span></button>
+      <div class="acc__body"><p>You leave with a plan: your treatment path at the clinic and a home program that fits your day. We review progress at each visit and adjust the plan as you recover.</p></div>
     </div>
   </div>
 </section>
@@ -282,6 +430,7 @@
       <a href="https://hoparc.com" target="_blank" rel="noopener">hoparc.com</a>
     </div>
   </div>
+  <div class="footer__word" aria-hidden="true">STAY WELL</div>
   <div class="footer__bottom">
     <span>© 2026 Stay Well Physiotherapy and Pelvic Health</span>
     <span><a href="https://hoparc.com" target="_blank" rel="noopener">Hands On Physiotherapy — Markham</a></span>

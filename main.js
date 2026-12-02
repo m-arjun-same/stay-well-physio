@@ -3,6 +3,23 @@
 (function () {
   "use strict";
 
+  /* ---------- preloader: % counter + bar (Fitosauna) ---------- */
+  var pre = document.getElementById("preloader");
+  var barEl = document.getElementById("preloader-bar");
+  var pctEl = document.getElementById("preloader-pct");
+  var p0 = null;
+  function pctStep(ts) {
+    if (!p0) p0 = ts;
+    var p = Math.min(1, (ts - p0) / 1150);
+    var v = Math.round(p * 100);
+    pctEl.textContent = v + "%";
+    barEl.style.width = v + "%";
+    if (p < 1) requestAnimationFrame(pctStep);
+    else setTimeout(function () { pre.classList.add("done"); }, 250);
+  }
+  requestAnimationFrame(pctStep);
+  setTimeout(function () { pre.classList.add("done"); }, 4000);
+
   /* ---------- Lenis smooth scroll ---------- */
   var lenis = null;
   if (window.Lenis) {
@@ -91,6 +108,49 @@
     window.open("https://wa.me/16478915272?text=" + encodeURIComponent(text), "_blank");
   });
 
+  /* ---------- info carousel 01/07 (Fitosauna) ---------- */
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".info-card"));
+  var infoCur = document.getElementById("info-cur");
+  var ci = 0;
+  function showCard(n) {
+    ci = (n + cards.length) % cards.length;
+    cards.forEach(function (c, i) { c.classList.toggle("is-active", i === ci); });
+    if (infoCur) infoCur.textContent = "0" + (ci + 1);
+  }
+  var ip = document.getElementById("info-prev"), inx = document.getElementById("info-next");
+  if (ip) ip.addEventListener("click", function () { showCard(ci - 1); });
+  if (inx) inx.addEventListener("click", function () { showCard(ci + 1); });
+  var stage = document.getElementById("info-stage");
+  if (stage && "ontouchstart" in window) {
+    var tx = null;
+    stage.addEventListener("touchstart", function (e) { tx = e.touches[0].clientX; }, { passive: true });
+    stage.addEventListener("touchend", function (e) {
+      if (tx === null) return;
+      var dx = e.changedTouches[0].clientX - tx;
+      if (Math.abs(dx) > 48) showCard(ci + (dx < 0 ? 1 : -1));
+      tx = null;
+    }, { passive: true });
+  }
+
+  /* ---------- accordion (Fitosauna) ---------- */
+  document.querySelectorAll(".acc__item").forEach(function (item) {
+    var head = item.querySelector(".acc__head");
+    var body = item.querySelector(".acc__body");
+    head.addEventListener("click", function () {
+      var isOpen = item.classList.contains("open");
+      document.querySelectorAll(".acc__item.open").forEach(function (o) {
+        o.classList.remove("open");
+        o.querySelector(".acc__body").style.maxHeight = "0px";
+        o.querySelector(".acc__head").setAttribute("aria-expanded", "false");
+      });
+      if (!isOpen) {
+        item.classList.add("open");
+        body.style.maxHeight = body.scrollHeight + "px";
+        head.setAttribute("aria-expanded", "true");
+      }
+    });
+  });
+
   /* ---------- GSAP motion system ---------- */
   if (window.gsap && window.ScrollTrigger) {
     gsap.registerPlugin(ScrollTrigger);
@@ -127,6 +187,20 @@
       gsap.fromTo(img, { yPercent: -7 }, { yPercent: 7, ease: "none",
         scrollTrigger: { trigger: img.parentElement, start: "top bottom", end: "bottom top", scrub: true } });
     });
+
+    // Fitosauna pinned text block: statements crossfade + bg parallax
+    var tbLines = document.querySelectorAll(".tb-line");
+    ScrollTrigger.create({
+      trigger: ".text-blocks", start: "top top", end: "bottom bottom",
+      onUpdate: function (self) {
+        var idx = Math.min(tbLines.length - 1, Math.floor(self.progress * tbLines.length));
+        tbLines.forEach(function (l, i) { l.classList.toggle("is-active", i === idx); });
+      }
+    });
+    gsap.fromTo("#tb-bg", { yPercent: -5 }, { yPercent: 5, ease: "none",
+      scrollTrigger: { trigger: ".text-blocks", start: "top bottom", end: "bottom top", scrub: true } });
+    gsap.fromTo("#vb-bg", { yPercent: -6 }, { yPercent: 6, ease: "none",
+      scrollTrigger: { trigger: ".video-block", start: "top bottom", end: "bottom top", scrub: true } });
 
     // counters
     gsap.utils.toArray("[data-count]").forEach(function (el) {
