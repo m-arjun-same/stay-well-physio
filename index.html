@@ -5,18 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Stay Well Physiotherapy and Pelvic Health — North Pickering, Ontario</title>
 <meta name="description" content="Stay Well Physiotherapy and Pelvic Health in North Pickering, Ontario. Physiotherapy, pelvic health, registered massage therapy, sports and post-surgical rehabilitation. Move better. Feel stronger. Live well.">
-<meta name="theme-color" content="#030407">
+<meta name="theme-color" content="#27221A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Archivo+Narrow:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600&family=Archivo+Narrow:wght@400;500;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
 
-<div class="preloader" id="preloader" aria-hidden="true"><div class="preloader__bar" id="preloader-bar"></div></div>
+<!-- Preloader (reference: percentage counter + bar) -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__centre">
+    <svg class="logo-mark preloader__mark" viewBox="0 0 40 52" fill="none" aria-hidden="true"><path d="M20 50 C20 34 20 18 20 2 M20 34 C12 30 6 22 6 12 M20 26 C28 22 34 14 34 4 M20 42 C13 39 8 33 7 25 M20 42 C27 39 32 33 33 25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    <span class="preloader__word">Stay Well</span>
+  </div>
+  <span class="preloader__pct" id="preloader-pct">0%</span>
+  <div class="preloader__track"><div class="preloader__bar" id="preloader-bar"></div></div>
+</div>
 
 <!-- ================= HEADER ================= -->
 <header class="header" id="header">
+  <button class="header__cell header__menu-btn" id="menu-button" aria-label="Open menu" aria-expanded="false">Menu</button>
   <div class="header__cell header__cell--logo">
     <a href="#top" class="logo" aria-label="Stay Well — home">
       <svg class="logo-mark" viewBox="0 0 40 52" fill="none" aria-hidden="true"><path d="M20 50 C20 34 20 18 20 2 M20 34 C12 30 6 22 6 12 M20 26 C28 22 34 14 34 4 M20 42 C13 39 8 33 7 25 M20 42 C27 39 32 33 33 25" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -29,9 +38,8 @@
     <a href="#questions">Questions</a>
     <a href="#clinic">The Clinic</a>
   </nav>
-  <div class="header__cell header__cell--phone"><a href="tel:+16478915272">+1 647 891 5272</a></div>
+  <div class="header__cell header__cell--wa"><a href="https://wa.me/16478915272" target="_blank" rel="noopener">Contact via WhatsApp</a></div>
   <div class="header__cell header__cell--cta"><a href="#contact" class="header__book">Book a visit</a></div>
-  <button class="header__cell header__burger" id="menu-button" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   <div class="menu" id="menu" aria-hidden="true">
     <nav class="menu__nav" aria-label="Menu">
       <a href="#care">Care Areas</a>
@@ -43,7 +51,7 @@
     </nav>
     <div class="menu__info">
       <p>Stay Well Physiotherapy and Pelvic Health</p>
-      <p>2866 Shortreed Gardens, Pickering, ON</p>
+      <p>2866 Shortreed Gardens, Pickering, ON L1X 0R6</p>
       <p><a href="https://wa.me/16478915272" target="_blank" rel="noopener">WhatsApp +1 647 891 5272</a></p>
     </div>
   </div>
@@ -55,91 +63,86 @@
   <div class="hero__bg"><img id="hero-bg-img" src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=2000&q=80&auto=format&fit=crop" alt="" fetchpriority="high"></div>
   <div class="hero__content">
     <div class="hero__header">
-      <p class="hero__kicker reveal">Physiotherapy · Pelvic Health — North Pickering</p>
+      <p class="hero__display reveal">Choose recovery</p>
       <h1 class="hero__title"><span class="line">Move better.</span><span class="line">Feel stronger.</span><span class="line">Live well.</span></h1>
+      <p class="hero__sub reveal">Stay Well physiotherapy is designed for people who want to support their health during quiet moments of rest — and every moment after.</p>
     </div>
     <div class="hero__main">
-      <p class="hero__left reveal">One-on-one physiotherapy and pelvic health care in North Pickering — assessed carefully, treated by hand, and planned around your life.</p>
-      <div class="hero__cta reveal">
-        <a class="btn btn--light" href="#contact"><span>Book a visit</span><span class="btn__arrow">→</span></a>
-      </div>
+      <p class="hero__left reveal">Physiotherapy &amp; pelvic health — North Pickering, Ontario</p>
+      <a class="showreel reveal" href="#visit"><span class="showreel__play">▶</span><span>Discover your first visit ’26</span></a>
     </div>
     <div class="hero__footer">
-      <span>North Pickering, Ontario</span>
-      <span>Grand opening — November 6, 2026</span>
-      <span>Stay Well Physiotherapy</span>
-      <span class="hero__footer-name">Mamta Shah, PT</span>
+      <span>Scroll to explore</span>
+      <span class="hero__footer-name">Stay Well</span>
     </div>
   </div>
 </section>
 
-<!-- ================= TEXT BLOCKS ================= -->
-<section class="text-block">
-  <img class="text-block__bg parallax-bg" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy">
-  <div class="text-block__inner reveal">
-    <h2>Modern life leaves<br>little room for recovery</h2>
-    <p>Work, family, training, repeat. The body keeps the score quietly — until it doesn't. Stay Well exists to give recovery a proper place in the week.</p>
-  </div>
-</section>
-<section class="text-block">
-  <img class="text-block__bg parallax-bg" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy">
-  <div class="text-block__inner reveal">
-    <h2>Care that begins<br>by listening</h2>
-    <p>Every plan here starts with a conversation and a careful assessment — not a template. What matters to you becomes the measure for every decision after.</p>
+<!-- ================= TEXT BLOCK — rotating statements (pinned) ================= -->
+<section class="text-blocks" id="text-blocks">
+  <div class="text-block">
+    <img class="text-block__bg" id="tb-bg" src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy">
+    <h2 class="tb-line is-active">Modern life leaves little room for recovery</h2>
+    <h2 class="tb-line">Stay Well is here to make recovery possible</h2>
+    <h2 class="tb-line">Hands-on care to “reset” body, mind, and muscle</h2>
   </div>
 </section>
 
 <!-- ================= INFO BLOCKS / CARE AREAS ================= -->
 <section class="info" id="care">
-  <div class="info__head">
-    <div class="info__intro reveal">
-      <p class="eyebrow">Care areas</p>
-      <h2>Seven areas of care,<br>one consistent plan</h2>
-      <p>From a first assessment to a return to the activities you love — each area of care connects into a single plan, carried from clinic to daily life.</p>
-      <div class="info__controls">
-        <button class="round-btn" id="info-prev" aria-label="Previous care areas">←</button>
-        <button class="round-btn" id="info-next" aria-label="Next care areas">→</button>
+  <div class="info__outer">
+    <div class="info__left">
+      <div class="info__left-content reveal">
+        <p class="eyebrow">Care areas</p>
+        <h2>Care, area by area</h2>
+        <p>Seven areas of care, one consistent plan — from a first assessment to a return to the activities you love, carried from clinic to daily life.</p>
+        <p class="info__counter"><span id="info-cur">01</span> / 07</p>
+        <div class="info__controls">
+          <button class="round-btn" id="info-prev" aria-label="Previous care area">←</button>
+          <button class="round-btn" id="info-next" aria-label="Next care area">→</button>
+        </div>
+      </div>
+    </div>
+    <div class="info__right">
+      <div class="info__stage" id="info-stage">
+        <article class="info-card is-active">
+          <figure class="info-card__img"><img src="assets/work-assessment.jpg" alt="Physiotherapist assessing a patient"></figure>
+          <h3>Physiotherapy</h3>
+          <p>Assessment-led care for pain, injury and movement — hands-on treatment and guided exercise, one-on-one.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1200&q=80&auto=format&fit=crop" alt="Gentle guided movement" loading="lazy"></figure>
+          <h3>Pelvic Health</h3>
+          <p>Private, unhurried care for pelvic health concerns — before and after birth, and at every stage of life.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="assets/work-hands-on.jpg" alt="Hands-on massage treatment"></figure>
+          <h3>Registered Massage Therapy</h3>
+          <p>Treatment-focused massage that supports your physiotherapy plan, in the same clinic, on the same page.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&q=80&auto=format&fit=crop" alt="Strength training for sports rehabilitation" loading="lazy"></figure>
+          <h3>Sports Injury Rehabilitation</h3>
+          <p>Structured return-to-sport rehabilitation — strength, control and confidence rebuilt stage by stage.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="assets/work-recovery.jpg" alt="Guided post-surgical rehabilitation exercise"></figure>
+          <h3>Post-Surgical Rehabilitation</h3>
+          <p>Rehabilitation that follows your surgeon's protocol, at your pace, from first steps to full return.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=1200&q=80&auto=format&fit=crop" alt="Calm light through leaves" loading="lazy"></figure>
+          <h3>TMJ &amp; Headache Treatment</h3>
+          <p>Care for jaw pain and related headaches, assessed together — the jaw, neck and posture as one picture.</p>
+        </article>
+        <article class="info-card">
+          <figure class="info-card__img"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1200&q=80&auto=format&fit=crop" alt="Sunlight in a quiet forest" loading="lazy"></figure>
+          <h3>Chronic Pain Management</h3>
+          <p>Patient, paced programs for persistent pain — building capacity gradually, with a plan you can keep.</p>
+        </article>
       </div>
     </div>
   </div>
-  <div class="info__track" id="info-track">
-    <article class="info-card reveal">
-      <figure class="info-card__img"><img src="assets/work-assessment.jpg" alt="Physiotherapist assessing a patient" loading="lazy"></figure>
-      <h3>Physiotherapy</h3>
-      <p>Assessment-led care for pain, injury and movement — hands-on treatment and guided exercise, one-on-one.</p>
-    </article>
-    <article class="info-card reveal">
-      <figure class="info-card__img"><img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=1200&q=80&auto=format&fit=crop" alt="Gentle guided movement" loading="lazy"></figure>
-      <h3>Pelvic Health</h3>
-      <p>Private, unhurried care for pelvic health concerns — before and after birth, and at every stage of life.</p>
-    </article>
-    <article class="info-card reveal">
-      <figure class="info-card__img"><img src="assets/work-hands-on.jpg" alt="Hands-on massage treatment" loading="lazy"></figure>
-      <h3>Registered Massage Therapy</h3>
-      <p>Treatment-focused massage that supports your physiotherapy plan, in the same clinic, on the same page.</p>
-    </article>
-    <article class="info-card reveal">
-      <figure class="info-card__img"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1200&q=80&auto=format&fit=crop" alt="Strength training for sports rehabilitation" loading="lazy"></figure>
-      <h3>Sports Injury Rehabilitation</h3>
-      <p>Structured return-to-sport rehabilitation — strength, control and confidence rebuilt stage by stage.</p>
-    </article>
-    <article class="info-card reveal">
-      <figure class="info-card__img"><img src="assets/work-recovery.jpg" alt="Guided post-surgical rehabilitation exercise" loading="lazy"></figure>
-      <h3>Post-Surgical Rehabilitation</h3>
-      <p>Rehabilitation that follows your surgeon's protocol, at your pace, from first steps to full return.</p>
-    </article>
-    <article class="info-card reveal">
-      <figure class="info-card__img"><img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?w=1200&q=80&auto=format&fit=crop" alt="Calm light through leaves" loading="lazy"></figure>
-      <h3>TMJ &amp; Headache Treatment</h3>
-      <p>Care for jaw pain and related headaches, assessed together — the jaw, neck and posture as one picture.</p>
-    </article>
-    <article class="info-card reveal">
-      <figure class="info-card__img"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=1200&q=80&auto=format&fit=crop" alt="Sunlight in a quiet forest" loading="lazy"></figure>
-      <h3>Chronic Pain Management</h3>
-      <p>Patient, paced programs for persistent pain — building capacity gradually, with a plan you can keep.</p>
-    </article>
-  </div>
-  <div class="info__progress"><span id="info-progress-bar"></span></div>
 </section>
 
 <!-- ================= TOP BLOCK ================= -->
@@ -149,22 +152,17 @@
   <a class="btn" href="#visit"><span>See your first visit</span><span class="btn__arrow">→</span></a>
 </section>
 
-<!-- ================= VIDEO / VISIT BLOCK ================= -->
-<section class="visit" id="visit">
-  <div class="visit__left reveal">
-    <p class="eyebrow">Your first visit</p>
-    <h2>What happens when<br>you come in</h2>
-    <p>Your first visit is a conversation and an assessment. We listen to what has not yet become words, test how you move, and agree on goals together. From there, a treatment takes form — hands-on care, guided exercise, and time given properly.</p>
-    <p>Please share only your name and contact details on our form — no symptoms or health information. We will call you back to discuss your care.</p>
-    <div class="visit__stats">
-      <div class="stat"><span class="stat__num">01</span><span class="stat__label">One-on-one<br>appointments</span></div>
-      <div class="stat"><span class="stat__num">07</span><span class="stat__label">Areas<br>of care</span></div>
-      <div class="stat"><span class="stat__num">03</span><span class="stat__label">Steps — assess,<br>treat, recover</span></div>
-    </div>
+<!-- ================= VIDEO BLOCK ================= -->
+<section class="video-block" id="visit">
+  <img class="video-block__bg" id="vb-bg" src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy">
+  <div class="video-block__left reveal">
+    <h2>Careful therapy, from the first visit</h2>
+    <p>Your first visit is a conversation and an assessment. We listen, test how you move, and agree on goals together — then a treatment takes form.</p>
   </div>
-  <div class="visit__right reveal">
-    <figure class="visit__img"><img class="parallax-img" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=1400&q=80&auto=format&fit=crop" alt="Physiotherapist at the clinic" loading="lazy"></figure>
-    <p class="visit__caption">Stay Well Physiotherapy and Pelvic Health — Seaton, North Pickering</p>
+  <a class="video-block__play" href="#questions" aria-label="See common questions"><span>▶</span></a>
+  <div class="video-block__right reveal">
+    <p>One-on-one appointments, a home program that fits your day, and follow-up that adjusts as you recover.</p>
+    <a class="btn btn--light" href="#contact"><span>Book a consultation</span><span class="btn__arrow">→</span></a>
   </div>
 </section>
 
@@ -175,7 +173,7 @@
   </div>
   <div class="questions__acc">
     <p class="eyebrow reveal">Questions</p>
-    <h2 class="reveal">Before your<br>first visit</h2>
+    <h2 class="reveal">Built for long-term recovery</h2>
     <div class="acc" id="acc">
       <div class="acc__item">
         <button class="acc__head" aria-expanded="false">How do I book an appointment?<span class="acc__icon">+</span></button>
@@ -204,8 +202,8 @@
 <!-- ================= TABLE / SERVICES ================= -->
 <section class="table-sec" id="services">
   <div class="table-sec__panel reveal">
-    <p class="eyebrow">Services at a glance</p>
-    <h2>What each visit includes</h2>
+    <p class="eyebrow">Services</p>
+    <h2>Choose your care</h2>
     <div class="table-wrap">
       <table>
         <thead><tr><th>Service</th><th>Focus</th><th>Format</th></tr></thead>
@@ -226,8 +224,8 @@
 <!-- ================= CERTIFICATES / CLINIC FACTS ================= -->
 <section class="facts" id="clinic">
   <div class="facts__head reveal">
-    <p class="eyebrow">The clinic</p>
-    <h2>Stay Well, in brief</h2>
+    <p class="eyebrow">Certificates &amp; facts</p>
+    <h2>The clinic, in brief</h2>
     <div class="facts__controls">
       <button class="round-btn" id="facts-prev" aria-label="Previous facts">←</button>
       <button class="round-btn" id="facts-next" aria-label="Next facts">→</button>
@@ -241,7 +239,7 @@
   </div>
 </section>
 
-<!-- ================= CLINIC NOTES (testimonials position) ================= -->
+<!-- ================= NOTES (testimonials position, clinic voice) ================= -->
 <section class="notes">
   <div class="notes__rail">
     <span class="notes__rail-label">From the clinic</span>
@@ -260,9 +258,9 @@
 
 <!-- ================= CTA + CONTACT ================= -->
 <section class="cta" id="contact">
-  <img class="cta__bg parallax-bg" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy">
+  <img class="cta__bg" id="cta-bg" src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=2000&q=80&auto=format&fit=crop" alt="" loading="lazy">
   <div class="cta__inner reveal">
-    <p class="eyebrow eyebrow--lime">Contact</p>
+    <p class="eyebrow eyebrow--amber">Contact</p>
     <h2>Start with words</h2>
     <p class="cta__text">Tell us just as it is — your name and how to reach you. No symptoms or health information on this form, please. We will call you back to discuss your care.</p>
     <form class="cta__form" id="contact-form" novalidate>
@@ -270,7 +268,7 @@
       <div class="field"><label for="f-contact">Phone or Email *</label><input id="f-contact" name="contact" type="text" autocomplete="tel" required><p class="field__note">So we can reply to your enquiry.</p></div>
       <div class="field"><label for="f-msg">Message *</label><textarea id="f-msg" name="message" rows="4" placeholder="A general enquiry — appointments, services, or directions" required></textarea></div>
       <p class="cta__policy">By sending, you agree to be contacted about your enquiry. Your details are used only to reply.</p>
-      <button type="submit" class="btn btn--lime"><span>Send via WhatsApp</span><span class="btn__arrow">→</span></button>
+      <button type="submit" class="btn btn--light"><span>Send via WhatsApp</span><span class="btn__arrow">→</span></button>
       <p class="cta__status" id="form-status" role="status"></p>
     </form>
     <p class="cta__alt">Prefer to talk? <a href="tel:+16478915272">Call +1 647 891 5272</a> · <a href="https://wa.me/16478915272" target="_blank" rel="noopener">WhatsApp</a></p>
@@ -308,7 +306,7 @@
   <div class="footer__word" aria-hidden="true">STAY WELL</div>
   <div class="footer__bottom">
     <span>© 2026 Stay Well Physiotherapy and Pelvic Health</span>
-    <span>Grand opening — November 6, 2026</span>
+    <span class="footer__bottom-right"><a href="https://hoparc.com" target="_blank" rel="noopener">Hands On Physiotherapy — Markham</a></span>
   </div>
 </footer>
 
